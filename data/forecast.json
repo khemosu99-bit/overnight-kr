@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-29",
-  "base_date": "2026-12-28",
-  "base_close": 5139.09,
-  "gap": 0.2563,
-  "lo": -1.3898,
-  "hi": 1.9023,
+  "date": "2026-12-30",
+  "base_date": "2026-12-29",
+  "base_close": 5238.44,
+  "gap": -0.7849,
+  "lo": -2.4386,
+  "hi": 0.8689,
   "regime": "중변동",
   "saved_at": "06:01",
   "indicators": [
     {
       "key": "EWY_r",
       "name": "EWY",
-      "pct": -1.48,
-      "price": 124.82,
-      "contrib": 0.014
+      "pct": -0.06,
+      "price": 124.88,
+      "contrib": 0.0
     },
     {
       "key": "SOX_r",
       "name": "반도체(SOX)",
-      "pct": 0.84,
-      "price": 9825.03,
-      "contrib": 0.3
+      "pct": -1.94,
+      "price": 9634.74,
+      "contrib": -0.696
     },
     {
       "key": "NASDAQ_r",
       "name": "나스닥",
-      "pct": -0.38,
-      "price": 25090.63,
-      "contrib": -0.126
+      "pct": -0.61,
+      "price": 24936.33,
+      "contrib": -0.188
     },
     {
       "key": "USDKRW_r",
       "name": "달러/원",
-      "pct": 0.15,
-      "price": 1338.2,
-      "contrib": -0.022
+      "pct": -0.09,
+      "price": 1332.09,
+      "contrib": 0.016
     }
   ]
 }
